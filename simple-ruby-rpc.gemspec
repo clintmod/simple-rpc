@@ -6,7 +6,7 @@ Gem::Specification.new do |spec|
   spec.name          = "simple-rpc"
   spec.version       = "1.0.6"
   spec.authors       = ["Clint M"]
-  spec.email         = ["cmodien@gmail.com"]
+  spec.email         = ["188043+clintmod@users.noreply.github.com"]
 
   spec.summary       = "A simple ruby library for doing machine local interprocess communication using unix sockets."
   spec.description   = "A simple ruby library for doing machine local interprocess communication using unix sockets."
